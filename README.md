@@ -27,9 +27,21 @@ I am a learner and builder interested in **data analytics** and **web developmen
 
 ## Tools and technologies
 
+## Tools and technologies
+
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,react,nodejs,mysql,git,github,vscode&theme=light" alt="Python, HTML, CSS, JavaScript, React, Node.js, MySQL, Git, GitHub, and VS Code" />
+<img src="https://skillicons.dev/icons?i=html,css,python,github,vscode,docker,azure&theme=light" alt="HTML, CSS, Python, GitHub, VS Code, Docker, Azure" />
+
+<br><br>
+
+<img src="https://cdn.simpleicons.org/databricks/FF3621" width="48" height="48" alt="Databricks" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/powerbi/F2C811" width="48" height="48" alt="Power BI" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/apachespark/E25A1C" width="48" height="48" alt="Apache Spark" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/apachekafka/231F20" width="48" height="48" alt="Apache Kafka" />
 
 </div>
 
