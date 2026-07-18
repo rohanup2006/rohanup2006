@@ -1,40 +1,72 @@
+<div align="center">
+
 # Rohan
 
-<!-- Replace the line below with your preferred professional introduction. -->
-Welcome to my GitHub profile. I use this space to share projects, learn by building, and document my development journey.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=700&lines=Data+Analytics+%7C+Web+Development;Turning+data+into+useful+insights;Building+clear%2C+practical+web+experiences" alt="Animated introduction" />
+
+[![Profile views](https://komarev.com/ghpvc/?username=rohanup2006&style=flat-square&color=2f81f7)](https://github.com/rohanup2006)
+[![GitHub followers](https://img.shields.io/github/followers/rohanup2006?style=flat-square&label=Followers&color=2f81f7)](https://github.com/rohanup2006?tab=followers)
+
+</div>
 
 ## About me
 
-- Interested in software development and practical problem-solving.
-- Building projects, improving technical skills, and exploring new technologies.
-- Open to learning, collaboration, and meaningful project opportunities.
+I am a learner and builder interested in **data analytics** and **web development**. I enjoy working with data, finding useful patterns, and creating web applications that are clear, functional, and easy to use.
 
-## Skills and tools
+- Exploring data analysis, dashboards, and visual storytelling
+- Building responsive web applications and practical projects
+- Learning through consistent practice, documentation, and collaboration
 
-<!-- Keep only the technologies you actually use. -->
+## Focus areas
 
-`HTML` · `CSS` · `JavaScript` · `Python` · `Git` · `GitHub`
+| Data analytics | Web development |
+| --- | --- |
+| Data cleaning and analysis | Responsive user interfaces |
+| Dashboards and visualizations | Frontend and backend fundamentals |
+| SQL and data-driven problem solving | APIs, databases, and deployment |
 
-## Featured work
+## Tools and technologies
 
-<!-- Add your best repositories here. Use this format for each project. -->
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js,react,nodejs,mysql,git,github,vscode&theme=light" alt="Python, HTML, CSS, JavaScript, React, Node.js, MySQL, Git, GitHub, and VS Code" />
+
+</div>
+
+## Featured projects
+
+<!-- Replace these examples with your actual repositories. -->
 
 ### [Project name](https://github.com/rohanup2006)
 
-One or two sentences explaining the problem the project solves, the main technologies used, and what you contributed.
+Briefly describe the problem, the main technologies used, and the result or learning from the project.
 
 ### [Project name](https://github.com/rohanup2006)
 
-One or two sentences explaining the problem the project solves, the main technologies used, and what you contributed.
+Briefly describe the problem, the main technologies used, and the result or learning from the project.
 
 ## GitHub activity
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=rohanup2006&show_icons=true&hide_title=true&hide_border=true" alt="Rohan's GitHub statistics" />
-</p>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rohanup2006&show_icons=true&hide_border=true&title_color=2F81F7&icon_color=2F81F7" alt="Rohan's GitHub statistics" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=rohanup2006&hide_border=true&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7" alt="Rohan's contribution streak" />
+
+</div>
+
+## Contribution animation
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rohanup2006/rohanup2006/output/github-contribution-grid-snake.svg" alt="Animated contribution graph" />
+
+</div>
 
 ## Connect
 
-- GitHub: [@rohanup2006](https://github.com/rohanup2006)
-<!-- Add LinkedIn, portfolio, or email links here if you want to share them publicly. -->
+<div align="center">
 
+[![GitHub](https://img.shields.io/badge/GitHub-rohanup2006-181717?style=for-the-badge&logo=github)](https://github.com/rohanup2006)
+<!-- Add LinkedIn, portfolio, or email links here when ready. -->
+
+</div>
