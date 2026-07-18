@@ -38,7 +38,6 @@ I am a learner and builder interested in **data analytics** and **web developmen
 <img src="https://cdn.simpleicons.org/databricks/FF3621" width="48" height="48" alt="Databricks" />
 &nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="48" height="48" alt="Power BI" />
-&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/apachespark/E25A1C" width="48" height="48" alt="Apache Spark" />
 &nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/apachekafka/231F20" width="48" height="48" alt="Apache Kafka" />
