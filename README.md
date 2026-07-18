@@ -27,8 +27,6 @@ I am a learner and builder interested in **data analytics** and **web developmen
 
 ## Tools and technologies
 
-## Tools and technologies
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,python,github,vscode,docker,azure&theme=light" alt="HTML, CSS, Python, GitHub, VS Code, Docker, Azure" />
@@ -37,7 +35,8 @@ I am a learner and builder interested in **data analytics** and **web developmen
 
 <img src="https://cdn.simpleicons.org/databricks/FF3621" width="48" height="48" alt="Databricks" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/powerbi/F2C811" width="48" height="48" alt="Power BI" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="48" height="48" alt="Power BI" />
+&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/apachespark/E25A1C" width="48" height="48" alt="Apache Spark" />
 &nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/apachekafka/231F20" width="48" height="48" alt="Apache Kafka" />
@@ -78,6 +77,7 @@ Briefly describe the problem, the main technologies used, and the result or lear
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-rohanup2006-181717?style=for-the-badge&logo=github)](https://github.com/rohanup2006)
+
 <!-- Add LinkedIn, portfolio, or email links here when ready. -->
 
 </div>
